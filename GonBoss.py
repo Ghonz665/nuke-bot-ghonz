@@ -8,7 +8,7 @@ from datetime import datetime
 #   CONFIG
 # ══════════════════════════════════════════════════════════════
 
-BOT_TOKEN           = "MTU4Mzg2NTAyOTMxOTU4OTkyMA.GP_-u1.aOVvEqn9NX4bWMz2e2wCQ_Tz-Cmh6L_K0Xgzb0"
+BOT_TOKEN           = "MTU4Mzg2NTAyOTMxOTU4OTkyMA.G2Pwiy.7z5hHPh8fiucB4QJhNJ-ZSbHsqk1t5gnmNetLo"
 PREFIX              = "x"
 CUSTOM_CHANNEL_NAME = "GON-ON-TOP"
 CUSTOM_SERVER_NAME  = "// GON SERVER"
